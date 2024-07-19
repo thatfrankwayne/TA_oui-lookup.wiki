@@ -7,7 +7,7 @@ The OUI lookup `oui` is available globally. You can view it in search with `| in
 Since MAC addresses may have inconsistent formats, the TA provides macros to perform the lookup in searches.
 
 - **LOOKUP_OUI(1)**: takes the name of the MAC address field to look up in argument 1; emits the `vendor` field if the OUI is found
-- **LOOKUP_OUI(2)**: takes the name of the MAC address field to look up in argument 1 and a custom fieldname to give to the emitted 'vendor' field in argument 2; emits the 'vendor' field with the fieldname as given in argument 2.
+- **LOOKUP_OUI(2)**: takes the name of the MAC address field to look up in argument 1 and a custom fieldname to give to the emitted `vendor` field in argument 2; emits the `vendor` field with the fieldname as given in argument 2.
 
 The macros validate the MAC address, extract the OUI from valid MAC addresses in unseparated form, then perform the lookup.
 
