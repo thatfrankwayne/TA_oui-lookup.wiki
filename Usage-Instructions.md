@@ -51,7 +51,7 @@ Even inconsistent use of separators is acceptable: `00:05-70:0a-1b2c` will work.
 Line 4 is invalid because it does not contain 12 digits.
 Line 5 is invalid because it uses '.' as a separator.
 Line 6 is invalid because it has extraneous characters after the otherwise valid MAC address.
-Line 7 is invalid because it has separators inside digits pairs.
+Line 7 is invalid because it has separators inside digit pairs.
 
 ### Example 2
 
